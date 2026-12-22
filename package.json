@@ -1,0 +1,14 @@
+{
+  "name": "opencode-openai-auto-continue",
+  "version": "0.1.0",
+  "description": "Resume OpenCode V2 sessions after OpenAI rate limits, ChatGPT usage limits, or output cutoffs.",
+  "keywords": ["opencode", "opencode-plugin", "openai"],
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts"],
+  "dependencies": {
+    "@opencode/plugin": "2.6.6"
+  }
+}
